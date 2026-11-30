@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "articles": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "category": "aesthetic",
-      "pmid": "41091202",
-      "title": "Litigation and Complications Arising from Aesthetic Body Surgery: A Systematic Review.",
-      "authors": "Mussabekova SA, Menchisheva Y, Morillas ÁV",
+      "pmid": "40494973",
+      "title": "Ethnic Variations and Surgical Outcomes in Rhinoplasty: A Systematic Review.",
+      "authors": "Reid D, Sejour PM, Kahlon S et al.",
       "journal": "Aesthetic Plast Surg",
-      "year": 2026,
-      "doi": "10.1007/s00266-025-05276-y",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41091202/",
-      "citation_count": 6,
-      "rcr": 3.3555023931314505,
-      "abstract": "BACKGROUND: Aesthetic body surgeries such as liposuction, abdominoplasty, gluteoplasty, and breast augmentation have seen a global rise. However, the growing popularity of these procedures has led to increased reports of postoperative complications and medico-legal disputes. OBJECTIVE: To systematically review complications and litigation outcomes associated with aesthetic body surgeries and identify the most common risk factors contributing to legal claims. METHODS: A systematic review was conducted in accordance with PRISMA guidelines (registration on PROSPERO ID: CRD420251043585). Forty-one studies published since between 2020 and 2025 were included. Complications, allegations, and legal outcomes were extracted and analysed. Risk of bias was assessed using JBI and ROBINS-I tools. RESULTS: Infection (48.7%), fat embolism (26.8%), and hematoma (21.9%) were the most frequent complications. Gluteal fat grafting had the highest mortality and legal risk, with a 7.77% incidence of fat embolism. Inadequate informed consent was a leading allegation in over 50% of cases. Claims most often resulted in dismissal (45-76%), but 20-40% led to settlements or plaintiff verdicts, especially in cases of severe complications such as embolism or disfigurement. The pooled average of favourable verdicts for surgeons was 54.3% (95% CI: 49-59%). Publication bias was suggested by asymmetrical funnel plot distribution and high heterogeneity (I CONCLUSION: Medico-legal disputes in aesthetic body surgery commonly arise from preventable complications, especially when informed consent is inadequate or postoperative care is substandard. Standardised consent process, improved documentation, procedure-specific risk communication, and regulation of outpatient practices are critical to reducing litigation risk. LEVEL OF EVIDENCE III: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "year": 2025,
+      "doi": "10.1007/s00266-025-04939-0",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40494973/",
+      "citation_count": 2,
+      "rcr": 2.6625167901510527,
+      "abstract": "BACKGROUND: Rhinoplasty, especially among diverse ethnic groups, requires specialized techniques to address anatomical differences and patient preferences. This systematic review focuses on the surgical outcomes and patient satisfaction in rhinoplasty, highlighting methods tailored to specific populations, particularly Asian and Hispanic individuals, who often seek subtle alterations that preserve ethnic identity. OBJECTIVE: To systematically review surgical approaches and outcomes in rhinoplasty for non-Caucasian patients, assessing efficacy, patient satisfaction, complication rates, and psychosocial impacts to guide practice improvements and enhance culturally sensitive care. METHODS: A comprehensive literature search was conducted across major databases, including PubMed, Embase, and Scopus, covering publications from 2000 to 2023. Studies were included based on their focus on ethnic rhinoplasty outcomes, patient satisfaction, or unique surgical techniques. The methodological quality was assessed using the MINORS scale for non-randomized studies. RESULTS: Of the 558 studies initially identified, 14 met the inclusion criteria. Analysis revealed that for Asian rhinoplasty, grafting techniques and minimally invasive approaches were commonly employed to achieve refined yet natural results. Hispanic rhinoplasty often addressed specific structural and aesthetic concerns, such as managing the nasolabial angle. Across studies, patients reported high satisfaction with outcomes, with lower complication rates associated with graft-supported techniques. CONCLUSION: This review emphasizes the need for culturally attuned approaches in rhinoplasty. Tailoring surgical techniques to the unique anatomical and aesthetic needs of different ethnic groups enhances both patient satisfaction and clinical outcomes. Addressing patient expectations and promoting techniques that preserve ethnic characteristics is essential for successful rhinoplasty outcomes in diverse populations. LEVEL OF EVIDENCE III: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
       "abstract_tr": "",
-      "score": 0.8
+      "score": 0.66
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "category": "reconstructive",
-      "pmid": "41712273",
-      "title": "Evolution of Length of Stay in Microsurgical Breast Reconstruction: A National Big Data Study of 21,777 Flaps from a 16-Year ACS-NSQIP Analysis.",
-      "authors": "Karamitros G, Catic A, Grant MP et al.",
-      "journal": "Plast Reconstr Surg",
-      "year": 2026,
-      "doi": "10.1097/PRS.0000000000012904",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41712273/",
-      "citation_count": 5,
-      "rcr": 2.768462618705552,
-      "abstract": "BACKGROUND: Reducing postoperative length of stay (LoS) benefits both patients and hospital systems. This study leverages the American College of Surgeons National Surgical Quality Improvement Program database to identify predictors of extended LoS after microsurgical free-flap breast reconstruction. METHODS: We retrospectively analyzed National Surgical Quality Improvement Program data (2007 to 2022) to identify factors influencing LoS after free-flap reconstruction, using Current Procedural Terminology code 19364 to identify cases. Candidate predictors were chosen based on clinical relevance and entered into a Poisson regression model. A backward stepwise selection approach, guided by the Akaike information criterion, was applied to derive the most parsimonious model. Incidence rate ratios with 95% confidence intervals were reported. RESULTS: A total of 21,771 free-flap reconstructions were analyzed. Procedure volume increased annually between 2007 and 2022, during which mean LoS decreased by 31.25%, from 4.64 to 3.19 days. Each year was associated with a 2.6% reduction in LoS (incidence rate ratio = 0.974; 95% CI, 0.972 to 0.976). Longer operative time increased LoS by 6.2% per hour (incidence rate ratio = 1.062; 95% CI, 1.060 to 1.065). Diabetes and bleeding disorders increased LoS by 5.8% and 15.1%, respectively. American Society of Anesthesiologists (ASA) classes II and III were associated with 4.4% and 8.5% longer LoS versus American Society of Anesthesiologists class I. CONCLUSIONS: From 2007 to 2022, LoS for free-flap breast reconstruction significantly declined, reflecting advancements in surgical techniques and perioperative care. Key predictors of extended LoS included operative time, comorbidities, and American Society of Anesthesiologists classification. These findings provide valuable insights for risk stratification and surgical planning.",
+      "pmid": "39701166",
+      "title": "Effect of Enhanced Recovery after Surgery in Morbidly Obese Patients Undergoing Free Flap Breast Reconstruction.",
+      "authors": "Stephens KL, DeVito RG, Hollenbeck ST et al.",
+      "journal": "J Reconstr Microsurg",
+      "year": 2025,
+      "doi": "10.1055/a-2506-1763",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39701166/",
+      "citation_count": 3,
+      "rcr": 2.623808294577147,
+      "abstract": "Enhanced recovery after surgery (ERAS) pathways have been widely implemented across many surgical practices, including autologous breast reconstruction. However, the benefits of ERAS in the morbidly obese population have yet to be defined.A retrospective chart review of patients undergoing deep inferior epigastric artery perforator (DIEP) flap breast reconstruction at our institution from 2017 to 2022 was performed. Length of stay (LOS), intensive care unit (ICU) utilization, opioid usage, cost, and flap outcomes were analyzed in patients with body mass index greater than 35 before and after ERAS implementation.Thirty-five morbidly obese patients receiving DIEP flap breast reconstruction were identified before ERAS and 18 after ERAS. There were no differences in unilateral versus bilateral or immediate versus delayed reconstruction. LOS decreased with ERAS (3.43 vs. 2.06 days,",
       "abstract_tr": "",
-      "score": 1.0
+      "score": 0.985
     }
   ]
 }
