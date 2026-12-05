@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "articles": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "category": "aesthetic",
-      "pmid": "37704325",
-      "title": "Buttock and Full Body Contouring Harmony.",
-      "authors": "César Durán Vega H",
-      "journal": "Clin Plast Surg",
-      "year": 2023,
-      "doi": "10.1016/j.cps.2023.05.002",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37704325/",
-      "citation_count": 4,
-      "rcr": 1.625041665512161,
-      "abstract": "The concept of the gluteal framework has significantly enhanced our understanding of the gluteal anatomy. The buttock does not constitute a bulging area in the human body. To be attractive, it must harmonize with all elements of the human body around it. Nevertheless, the changes in patient desires and demands, in addition to innovations in surgical technique open a field of opportunity to achieve more beautiful and natural results. In this work, the main updates in the management of body contouring are condensed, including new safe and aesthetic fat infilration techniques.",
+      "pmid": "37010463",
+      "title": "Clinical Practice Patterns in Abdominoplasty: 16-Year Analysis of Continuous Certification Data from the American Board of Plastic Surgery.",
+      "authors": "Stein MJ, Weissman JP, Harrast J et al.",
+      "journal": "Plast Reconstr Surg",
+      "year": 2024,
+      "doi": "10.1097/PRS.0000000000010500",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37010463/",
+      "citation_count": 10,
+      "rcr": 5.261649640149607,
+      "abstract": "BACKGROUND: The authors evaluated trends in practice patterns for abdominoplasty based on a 16-year review of tracer data collected by the American Board of Plastic Surgery as part of the continuous certification process. METHODS: To facilitate comparison of an equal number of patients over time, tracer data from 2005 to 2021 were split into an early cohort (EC) (from 2005 to 2014) and a recent cohort (RC) (from 2015 to 2021). Fisher exact tests and two-sample t tests were used to compare patient demographics, surgical techniques, and complication rates. RESULTS: Data from 8990 abdominoplasties (EC, n = 4740; RC, n = 4250) were analyzed. RC abdominoplasties report a lower rate of complications (RC, 19%; EC, 22%; P < 0.001) and a lower rate of revision surgery (RC 8%; EC, 10%; P < 0.001). This has occurred despite the increased use of abdominal flap liposuction (RC, 25%; EC, 18%; P < 0.001). There has been a decline in the use of wide undermining (81% versus 75%; P < 0.001), vertical plication of the abdomen (89% versus 86%; P < 0.001), and surgical drains (93% versus 89%; P < 0.001). Abdominoplasty surgery is increasingly performed in an outpatient setting, with increased use of chemoprophylaxis for thrombosis prevention. CONCLUSIONS: Analysis of these American Board of Plastic Surgery tracer data highlights important trends in clinical practice over the past 16 years. Abdominoplasty continues to be a safe and effective procedure with similar complication and revision rates over the 16-year period.",
       "abstract_tr": "",
-      "score": 0.5847
+      "score": 0.97
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "category": "reconstructive",
-      "pmid": "35690503",
-      "title": "Effectiveness and safety of immediate application of negative pressure wound therapy in head and neck free flap reconstruction: a systematic review.",
-      "authors": "Marouf A, Mortada H, Khedr B et al.",
-      "journal": "Br J Oral Maxillofac Surg",
+      "pmid": "36127377",
+      "title": "Flap monitoring with incisional negative pressure wound therapy (NPWT) in diabetic foot patients.",
+      "authors": "Park JH, Park JU",
+      "journal": "Sci Rep",
       "year": 2022,
-      "doi": "10.1016/j.bjoms.2022.04.003",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35690503/",
+      "doi": "10.1038/s41598-022-20088-9",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36127377/",
       "citation_count": 9,
-      "rcr": 1.4561690290019778,
-      "abstract": "To our knowledge this is the first systematic review of the immediate application of negative pressure wound therapy (NPWT) to the head and neck in free flap reconstruction. We conducted a systematic search of the PubMed and Cochrane databases in October 2021 using the MeSH terms 'negative pressure wound therapy', 'free flaps', 'microsurgery', and 'vacuum-assisted closure'. Included studies evaluated the use of immediate NPWT in head and neck free flap reconstruction. Outcomes, indications, monitoring, and reported complications were retrieved. Of the 908 articles searched, nine published between 2000 and 2021 were included: four retrospective studies and five case series. NPWT was applied to 56 free flaps, and 54 had successful outcomes. The most common reported indication for flap reconstruction was malignancy. NPWT has the potential to be a valuable tool for complicated wounds, and further studies are needed to quantify functional and aesthetic outcomes.",
+      "rcr": 1.3831872005014465,
+      "abstract": "Various types of flaps are considered as reconstructive options for patients with diabetic foot ulcer. However, flap reconstruction for diabetic foot ulcer treatment is particularly challenging because of the relatively limited collateral perfusion in the distal lower extremity. This study evaluated the efficacy and safety of a novel postoperative monitoring procedure implemented in conjunction with negative pressure wound therapy immediately after flap operations for treating diabetic foot. A retrospective analysis was performed on diabetic foot patients who underwent free flaps and perforator flaps from March 2019 through August 2021. The surgical outcomes of interest were the rates of survival and complications. On the third postoperative day, patients underwent computed tomography angiography to check for pedicle compression or fluid collection in the sub-flap plane. Monitoring time, as well as comparisons between NPWT and conventional methods, were analyzed. Statistical analysis was performed between the two groups. This study included 26 patients. Among patients, the negative pressure wound Therapy treated group included 14 flaps and the conventional monitoring group included 12 flaps. There was no significant intergroup difference in flap survival rate (p = 0.83). In addition, there was no significant intergroup difference in the diameters of perforators or anastomosed vessels before and after negative pressure wound therapy (p = 0.97). Compared with conventional monitoring, flap monitoring with incisional negative pressure wound therapy was associated with a significantly lower mean monitoring time per flap up to postoperative day 5. Although conventional monitoring is widely recommended, especially for diabetic foot ulcer management, the novel incisional negative pressure wound therapy investigated in this study enabled effortless serial flap monitoring without increasing complication risks. The novel flap monitoring technique is efficient and safe for diabetic foot patients and is a promising candidate for future recognition as the gold standard for flap monitoring.",
       "abstract_tr": "",
-      "score": 0.6775
+      "score": 0.7217
     }
   ]
 }
