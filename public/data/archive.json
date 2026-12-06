@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-06",
+    "category": "aesthetic",
+    "pmid": "39606895",
+    "title": "Patient Satisfaction after Open Rhinoseptoplasty: What Do the Statistics Say?",
+    "authors": "Jadczak M, Krzywdzińska S, Jurkiewicz D",
+    "journal": "Otolaryngol Pol",
+    "year": 2024,
+    "doi": "10.5604/01.3001.0054.7430",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39606895/",
+    "citation_count": 2,
+    "rcr": 1.6383361223489414,
+    "abstract": "&lt;b&gt;Introduction:&lt;/b&gt; In its assumptions, rhinoplasty is intended to improve the aesthetics and restore normal function of the nose. In the Polish literature, a new tool has recently emerged for simultaneous assessment of the impact of rhinoseptoplasty on the external appearance and functionality of the nose.&lt;b&gt;Aim:&lt;/b&gt; The aim of this study consisted in the surveying of patients having undergone rhinoplasty procedures using a validated and translated Standardized Cosmesis and Health Nasal Outcomes Survey (SCHNOS) questionnaire and the Rhinoplasty Outcome Evaluation (ROE) questionnaire to assess the functional and aesthetic outcomes of rhinoplasty.&lt;b&gt;Materials and methods:&lt;/b&gt; A total of 106 subjects (N = 78 [73.6%] women and N = 28 men [26.4%]) aged 18 to 56 years (M = 33.99; SD = 9.77) participated in the study. The data were subjected to statistical analysis.&lt;b&gt;Results:&lt;/b&gt; The analysis revealed significant differences between the measurements for all analyzed variables (p &lt; 0.001). Statistically significantly lower SCHNOS scores and significantly higher ROE scores were reported in the postoperative assessments, with a strong effect for the difference of means (&gt; 0.5).&lt;b&gt;Conclusions:&lt;/b&gt; Properly performed rhinoplasty results in both aesthetic and, most importantly, functional improvement regardless of the patient's age and gender.",
+    "abstract_tr": "",
+    "score": 0.5825
+  },
+  {
+    "date": "2026-12-06",
+    "category": "reconstructive",
+    "pmid": "38704231",
+    "title": "Inset techniques for the DIEP flap - what improves aesthetic outcomes?",
+    "authors": "Kadhum M, Symonette C, Javed MU",
+    "journal": "Acta Chir Plast",
+    "year": 2024,
+    "doi": "10.48095/ccachp202410",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38704231/",
+    "citation_count": 3,
+    "rcr": 1.4417091263794792,
+    "abstract": "INTRODUCTION: The deep inferior epigastric perforator (DIEP) flap is widely considered as the gold standard in breast reconstruction. The inset technique of the DIEP flap is crucial in determining the overall aesthetic outcome; however, to date no systematic review is available that comprehensively assesses the various techniques. Evaluation of topic: A systematic review was performed according to the PRISMA guidelines. The methodology is outlined within our published protocol (Prospero CRD42023449477). Included articles met a minimal criterion compromising of the intervention (DIEP free flap for breast reconstruction) and outcomes (aesthetic and clinical outcomes). Six articles were included in this review, with a total of 346 patients and a follow-up ranging from 6 months to 4 years. Four articles were of a prospective case series study design, one article was a randomized controlled trial, and one article was a case-control study. The risk of bias was assessed to be high in the case series, but low and moderate in the randomized controlled trial and case-control study respectively. CONCLUSION: Although limited by the quality of the evidence, the single aesthetic unit principle, dual-plane inset, elimination of the need for a skin paddle, appropriate flap positioning and rotation, and algorithmic in-setting may all improve the aesthetic outcome of DIEP free flaps.",
+    "abstract_tr": "",
+    "score": 0.645
+  },
+  {
     "date": "2026-12-05",
     "category": "aesthetic",
     "pmid": "37010463",
