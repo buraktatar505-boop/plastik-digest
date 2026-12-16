@@ -17,6 +17,22 @@
   },
   {
     "date": "2026-12-16",
+    "category": "aesthetic",
+    "pmid": "40167069",
+    "title": "A 10-Year Analysis of Resident Aesthetic Surgery Clinic: Abdominoplasty Performed by Residents Is Safe and Leads to Comparable Outcomes to Attending Surgeons.",
+    "authors": "Pandya S, Fedor CJ, Liu HY et al.",
+    "journal": "Ann Plast Surg",
+    "year": 2025,
+    "doi": "10.1097/SAP.0000000000004260",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40167069/",
+    "citation_count": 3,
+    "rcr": 2.965182997201972,
+    "abstract": "INTRODUCTION: Resident-led aesthetic clinics have been introduced in plastic surgery training programs to enhance residents' experience in cosmetic procedures. Although these clinics provide valuable hands-on training, concerns regarding the safety of resident-led surgeries, such as abdominoplasty, remain. This study aims to evaluate the safety of abdominoplasty performed by residents compared to those performed by attending surgeons. METHODS: A retrospective cohort study was conducted for abdominoplasty cases performed at a single academic center between 2012 and 2022. Cases were categorized based on whether the primary surgeon was a resident or an attending physician. Patient demographics, operative details, and complications (both acute and long-term) were collected and statistically analyzed. Outcomes were compared using comparative statistics and regression analysis. RESULTS: A total of 89 abdominoplasty cases were reviewed, with 49 led by attending physicians and 40 by residents under supervision. There was no statistically significant difference in overall complication rates between the 2 groups (P > 0.05). Resident-led cases had a longer operative time (P < 0.0001) and more frequent concurrent liposuction (P < 0.001). Despite these differences, acute complications, such as seroma and hematoma, and long-term complications, such as hypertrophic scarring and skin necrosis, were comparable between groups, supporting the noninferiority of resident-led procedures. CONCLUSIONS: The outcomes of abdominoplasties performed by residents in a supervised clinic were comparable to those conducted by attending surgeons, affirming the safety of resident-led aesthetic clinics. These findings support the integration of resident clinics into plastic surgery training, where they offer significant educational benefits and maintain high standards of patient care. Further multicenter studies are recommended to corroborate these findings and assess additional outcome measures, such as patient satisfaction.",
+    "abstract_tr": "",
+    "score": 0.922
+  },
+  {
+    "date": "2026-12-16",
     "category": "reconstructive",
     "pmid": "40131545",
     "title": "The localization of septo-cutaneous perforators of free fibular flaps determines the postoperative accuracy of maxillofacial reconstructions and should therefore be included in virtual surgical planning procedures.",
@@ -30,6 +46,22 @@
     "abstract": "PURPOSE: To investigate whether deviations in the localization of the main septo-cutaneous perforator (SCP) in maxillofacial reconstruction with free fibula flaps (FFF) lead to inaccuracies in the reconstruction result with respect to virtual surgical planning (VSP) procedures. METHODS: The consecutive VSP planning data of a total of 24 patients who either underwent resection of a bone-destructive malignancy or underwent maxillofacial reconstruction with FFF due to another osteodestructive lesion were retrospectively analyzed together with the postoperative computed tomography (CT) control data set and the preoperative computed tomographic angiograms (CTA). The deviations of the VSP from the actual position of the main SCP were quantified morphometrically to evaluate the impact on the reconstruction accuracy. RESULTS: Significant differences in bone segment surfaces (p = 0.0006) and bone segment volumes (p = 0.0001) were observed between VSP and postoperative reconstruction results. A significant positive linear relationship was found between the distance of the SCP from the inferior margin of the lateral malleolus (p = 0.0362, R CONCLUSIONS: The data provide evidence that the integration of the main SCP into the VSP procedures improves the predictability and accuracy of postoperative reconstruction outcomes.",
     "abstract_tr": "",
     "score": 0.785
+  },
+  {
+    "date": "2026-12-16",
+    "category": "reconstructive",
+    "pmid": "39612518",
+    "title": "Local recurrences after DIEP reconstruction of the breast - Epidemiology and strategies for treatment.",
+    "authors": "Abdallah A, Andree C, Munder B et al.",
+    "journal": "J Plast Reconstr Aesthet Surg",
+    "year": 2025,
+    "doi": "10.1016/j.bjps.2024.11.016",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39612518/",
+    "citation_count": 2,
+    "rcr": 1.3609685335165271,
+    "abstract": "Breast cancer is the most common cancer diagnosed in women. Breast reconstruction can be performed with autologous fat tissue, implants, or a combination of both. Overall, there is no increased risk of breast cancer recurrence after autologous breast reconstruction compared to mastectomy alone. The aim of our study is to evaluate the recurrence rate after deep inferior epigastric perforator (DIEP) flap reconstruction in our patients' series as well as to describe the management of local recurrence based on our experience. We conducted a retrospective, bi-centric observational study. A total of 666 patients who underwent breast reconstruction with a DIEP flap at the two breast centers were included. Among 238 patients of breast center no. 1 who received DIEP flap reconstruction, an axillary and five local recurrences were observed. At breast center no. 2, which included 428 patients, seven local recurrences occurred. In total, 13 cases of recurrence were identified, yielding a recurrence prevalence of 2% this study population. In case of local recurrence, tumor resection with preservation of the DIEP flap is possible. Different techniques can be used to preserve flap perfusion.",
+    "abstract_tr": "",
+    "score": 0.801
   },
   {
     "date": "2026-12-15",
