@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "articles": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "category": "aesthetic",
-      "pmid": "39681690",
-      "title": "Refining Abdominoplasty: A Novel Technique for Umbilical Reconstruction.",
-      "authors": "di Diego JM, Serra FE, Mastronardi L et al.",
+      "pmid": "34845518",
+      "title": "Translation, Cultural Adaptation and Validation of the Standardized Cosmesis and Health Nasal Outcomes Survey (SCHNOS) in Italian.",
+      "authors": "Battista RA, Ferraro M, Piccioni LO et al.",
       "journal": "Aesthetic Plast Surg",
-      "year": 2025,
-      "doi": "10.1007/s00266-024-04525-w",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39681690/",
-      "citation_count": 3,
-      "rcr": 3.2846001523358783,
-      "abstract": "BACKGROUND: The umbilicus holds significant aesthetic and symbolic importance in abdominal contouring. Its position, shape, and overall appearance are pivotal in determining the success and patient satisfaction after abdominoplasty, although the best way to archive it is discussed. We present our technique with our statistics and complication rate. METHODS: We conducted a literature review using PubMed and a retrospective review of patients between March 2023 and October 2023. Our technique involves specific steps to ensure a natural and aesthetically pleasing umbilicus, with minimal complications. RESULTS: Of 49 patients, 4% experienced umbilical complications (2% partial dehiscence of umbilical knot, 2% necrosis of the navel), and 96% had no complications. Our technique showed a similar complication rate as the studies evaluated. CONCLUSION: Our technique for umbilical reconstruction provides superior aesthetic outcomes and minimized complications, making it a viable option in abdominoplasty procedures. BULLET POINT LIST: Novel Technique: The study introduces a new technique for umbilical reconstruction in abdominoplasty, emphasizing superior aesthetic outcomes and minimal complications. Low Complication Rate: Of the 49 patients studied, only 4% experienced complications, demonstrating the safety and efficacy of the technique. Patient Satisfaction: High patient satisfaction was noted, with feedback highlighting the natural and aesthetically pleasing appearance of the reconstructed umbilicus. Comprehensive Review: The research includes a thorough literature review and a retrospective analysis of patients, providing a well-rounded perspective on the technique's. LEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "year": 2022,
+      "doi": "10.1007/s00266-021-02677-7",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34845518/",
+      "citation_count": 13,
+      "rcr": 2.61400234614113,
+      "abstract": "BACKGROUNDS: Rhinoplasty necessarily concerns functional and cosmetic aspects, and outcomes of both should be assessed in each patient. There has been a lack in the literature in Italian for a comprehensive tool for assessing both aspects of rhinoplasty. The objective is to translate and validate the Standardized Cosmesis and Health Nasal Outcomes Survey (SCHNOS) into Italian. METHODS: Forward and back-translation was used. Content validity was evaluated by experts and by patient interviews. Internal consistency was assessed by a Cronbach's alpha. The structure validity was assessed by an exploratory factor analysis. RESULTS: Cognitive interviews of 10 rhinoplasty patients resulted in a good overall comprehension of the SCHNOS. Of the 411 respondents, 281 (32%) were women, and the average age was 33.6 (11.3) years. The alpha was excellent for both the obstruction domain (SCHNOS-O) (0.90) and the cosmetic domain (SCHNOS-C) (0.94). All the correlations between repeated measures were moderate to very strong. The exploratory factor analysis demonstrated unidimensionality of both the SCHNOS-O and the SCHNOS-C scores. CONCLUSIONS: The SCHNOS was successfully translated and validated in Italian and can be recommended for a clinical use among rhinoplasty patients. LEVEL OF EVIDENCE III: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
       "abstract_tr": "",
-      "score": 0.7658
+      "score": 0.74
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "category": "reconstructive",
-      "pmid": "35183371",
-      "title": "Outcomes of anastomotic venous flow couplers in head and neck free flap reconstruction - five-year experience in a single centre.",
-      "authors": "Bowe CM, Twigg J, Salker AM et al.",
-      "journal": "Br J Oral Maxillofac Surg",
+      "pmid": "35796741",
+      "title": "\"Immediate versus delayed autologous breast reconstruction in patients undergoing post-mastectomy radiation therapy: A paradigm shift\".",
+      "authors": "Wu Young MY, Garza RM, Chang DW",
+      "journal": "J Surg Oncol",
       "year": 2022,
-      "doi": "10.1016/j.bjoms.2022.01.002",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35183371/",
-      "citation_count": 10,
-      "rcr": 1.753039931194377,
-      "abstract": "Flow couplers for venous anastomosis, which enable the invasive monitoring of free flaps during the postoperative period with a continuous venous signal audible immediately after completion of the anastomosis, have been reported to be reliable, sensitive, and specific as anastomotic flap monitoring adjuncts. The purpose of this study was to evaluate the reliability, sensitivity, specificity, and outcomes of surgical exploration, and the impact on free-flap survival of the venous anastomotic flow coupler for microvascular head and neck reconstruction in a consecutive series of patients. This is a retrospective review of consecutive patients treated in the department of oral and maxillofacial surgery who underwent reconstruction of a head and neck defect using venous anastomosis with a flow coupler-vascularised free flap between October 2015 and December 2020. A total of 189 patients had free-flap reconstruction of head and neck defects. We compared the venous flow coupler group (n = 72) with patients who had free flaps with hand-sewn anastomoses over the same period (n = 117). There were no false positive/negatives associated with the flow coupler as an implantable flap monitor. The flow coupler cohort had a significantly higher flap salvage rate compared with free flaps that were monitored clinically (p = 0.04). The venous flow coupler has been shown to be a reliable microvascular anastomotic and invasive flap monitor that enables accurate and timely detection of flap compromise and prompt, successful free-flap salvage.",
+      "doi": "10.1002/jso.27005",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35796741/",
+      "citation_count": 12,
+      "rcr": 1.5347393762308854,
+      "abstract": "BACKGROUND: While negative impacts of radiation on breast reconstruction have been well accepted, timing of autologous breast reconstruction in the setting of postmastectomy radiation therapy (PMRT) is still evolving. This study aims to address the dilemma of breast reconstruction timing in patients receiving PMRT. METHODS: A retrospective chart review was performed evaluating patients who underwent PMRT and autologous breast reconstruction. Postoperative complication and revision rates were compared. RESULTS: Thirty-six immediate (immediate breast reconstruction [IBR]) and 89 delayed reconstructions (delayed breast reconstruction [DBR]) were included with comparable patient characteristics between groups. Overall complication rates were not significantly different, or when separately assessing for surgical site infections, wound dehiscence, fat necrosis, or substantial volume loss. No free flaps were lost in either group. Revision rates were significantly lower in the IBR group (p = 0.02). DBR resulted in appreciably larger volumes of fat grafting to the therapeutically reconstructed breast (p = 0.01) and more contralateral mastopexies (p = 0.02). No significant difference was observed in fat necrosis excision, breast reduction, or need for secondary flap reconstruction or prosthetic use for volume loss. CONCLUSIONS: IBR in the setting of PMRT does not result in higher rates of complications and requires fewer overall revisions, making it a compelling option for patients undergoing PMRT.",
       "abstract_tr": "",
-      "score": 0.6983
+      "score": 0.74
     }
   ]
 }
