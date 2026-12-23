@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "articles": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "aesthetic",
-      "pmid": "40394313",
-      "title": "Lateral Crural Mid-Down Flap Technique in Primary Rhinoplasty.",
-      "authors": "Kaderi S, Ekinci C, Karabağlı Y",
-      "journal": "Aesthetic Plast Surg",
+      "pmid": "40795463",
+      "title": "The Health Benefits of Aesthetic Breast Surgery.",
+      "authors": "Nassab R, Ho-Asjoe M",
+      "journal": "Aesthet Surg J",
       "year": 2025,
-      "doi": "10.1007/s00266-025-04896-8",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40394313/",
+      "doi": "10.1093/asj/sjaf093",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40795463/",
       "citation_count": 2,
-      "rcr": 1.982952371105817,
-      "abstract": "BACKGROUND: Nasal tip surgery, especially the correction of deformities of the lateral crura, is perhaps one of the most difficult areas of rhinoplasty, and many different techniques have been described in the literature. OBJECTIVES: The authors describe a new flap technique for the correction of excessive convexity of lateral crura causing boxy, bulbous, and parentheses tip deformities. METHODS: Thirty patients were randomly divided into two groups with equal numbers of male and female patients in each group. In half of the patients, lateral crural correction was performed with the cephalic excision (CE) method, while in the other half, it was performed with the lateral crural mid-down flap (LCMF) technique described by the authors. SCHNOS (standardized cosmetic and health nose outcomes questionnaire), nasal pinching questionnaire, and VAS (visual analog scale) were used to evaluate the results within and between groups. RESULTS: While significant improvement was observed in both techniques according to SCHNOS and VAS compared to preoperative evaluation, no significant difference was observed between the two groups. On the other hand, in the nasal pinching questionnaire, which includes more specific questions about the nasal tip aesthetics and nasal valve function, better postoperative results were obtained in the LCMF technique, while deterioration was observed in the CE technique according to preoperative findings. CONCLUSION: The LCMF technique can be considered as an easy and suitable technique for the correction of lateral crura, especially in patients with excessively convex lateral crura with a bulbous nasal tip. LEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "rcr": 1.9525123127774386,
+      "abstract": "Aesthetic breast surgery is one of the most performed procedures in women worldwide. There can be many indications for surgery of the breast, from hypoplasia to hypertrophy, as well as congenital anomalies. The outcomes of aesthetic breast surgery not only affect the physical appearance of the patient, but also contribute to a wealth of additional functional, psychological, and emotional benefits. This article aims to deliver an overview of some the latest literature regarding the benefits of aesthetic surgery of the breast, including breast augmentation, reduction mammaplasty, and tuberous breast deformity correction.",
       "abstract_tr": "",
-      "score": 0.66
+      "score": 0.7572
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "reconstructive",
-      "pmid": "39523038",
-      "title": "Free Flap Reconstruction of the Oropharynx.",
-      "authors": "Go BC, Gordon AJ, Brody RM et al.",
-      "journal": "Facial Plast Surg Clin North Am",
-      "year": 2025,
-      "doi": "10.1016/j.fsc.2024.07.005",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39523038/",
-      "citation_count": 2,
-      "rcr": 1.4444283170449579,
-      "abstract": "Reconstruction of the oropharynx plays a critical role in preserving quality of life after surgical resection of oropharyngeal carcinoma. Free tissue is one of several reconstructive options, which can closely approximate native oropharyngeal anatomy and lead to favorable functional outcomes in carefully selected patients. Here, the authors provide an overview of the indications, treatment options, functional outcomes, potential complications, and future considerations for free flap reconstruction of the oropharynx.",
+      "pmid": "37464217",
+      "title": "Serial Comparison of Patient-Reported Outcomes of Immediate Breast Reconstruction: Direct-to-Implant Versus Deep Inferior Epigastric Perforator Flap.",
+      "authors": "Lee MK, Hwang JW, Park JW et al.",
+      "journal": "Aesthetic Plast Surg",
+      "year": 2024,
+      "doi": "10.1007/s00266-023-03505-w",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37464217/",
+      "citation_count": 6,
+      "rcr": 1.2158933033593278,
+      "abstract": "BACKGROUND: Direct-to-implant (DTI) and deep inferior epigastric artery perforator (DIEP) flaps are the two most common methods of immediate breast reconstruction. This study aimed to compare patient-reported outcomes between the two methods and to evaluate whether outcomes change over time. METHODS: The data of patients who underwent immediate breast reconstruction using DTI or DIEP flaps between July 2017 and October 2021 were retrospectively reviewed. Patients who completed the BREAST-Q Reconstruction Module at 6 months and > 12 months after reconstruction were analyzed. Mann-Whitney and Wilcoxon signed-rank test were used to compare outcome between DTI and DIEP groups, and serial comparisons were performed. RESULTS: Of 375 patients included in the analysis, 146 patients completed questionnaires > 1 year of follow-up (20.79 ± 8.55 months). The DTI and DIEP groups had 102 (69.9%) and 44 (30.1%) patients, respectively. There were no intergroup differences in the mean scores representing any of the domains at 6 postoperative months. After > 1 year of follow-up, patients who underwent DIEP-flap reconstruction had greater satisfaction with their breast reconstructions (p < 0.001) and greater satisfaction with their overall outcomes (p < 0.001). In the DTI group, satisfaction scores did not change over time in any of the domains. In the DIEP group, however, the mean scores reflecting satisfaction with the breast (p = 0.001), overall outcome (p = 0.045), psychosocial well-being (p = 0.015), and sexual well-being (p = 0.042) significantly increased over long-term follow-up relative to the scores at 6 postoperative months. CONCLUSIONS: Patient-reported outcomes improved over time in association with DIEP reconstructions, reflecting higher satisfaction levels than those associated with DTI reconstruction. LEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these evidence-based medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
       "abstract_tr": "",
-      "score": 0.7017
+      "score": 0.6994
     }
   ]
 }
