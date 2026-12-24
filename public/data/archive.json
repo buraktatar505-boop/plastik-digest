@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-24",
+    "category": "aesthetic",
+    "pmid": "40227917",
+    "title": "Preservation Rhinoplasty Versus Structural Rhinoplasty in Dorsal Hump Reduction: A Systematic Review and Meta-Analysis of Randomized Controlled Studies.",
+    "authors": "Shim SR, Kim JY, Lee SM et al.",
+    "journal": "Facial Plast Surg Aesthet Med",
+    "year": 2025,
+    "doi": "10.1089/fpsam.2024.0382",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40227917/",
+    "citation_count": 2,
+    "rcr": 2.070571196805842,
+    "abstract": "",
+    "abstract_tr": "",
+    "score": 0.7572
+  },
+  {
+    "date": "2026-12-24",
+    "category": "reconstructive",
+    "pmid": "34783366",
+    "title": "Bilateral free flap breast reconstruction using venous cross-over bypass to contralateral internal mammary artery for salvaging thrombosed arterial anastomosis in unilateral repeated irradiation of the breast: A case report.",
+    "authors": "Cai A, Geierlehner A, Arkudas A et al.",
+    "journal": "Microsurgery",
+    "year": 2022,
+    "doi": "10.1002/micr.30839",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34783366/",
+    "citation_count": 5,
+    "rcr": 0.9654416837360661,
+    "abstract": "Adjuvant radiotherapy in breast cancer patients might enhance complications after autologous breast reconstruction, including thrombosis of the internal mammary artery (IMA) precluding its use as recipient vessel. This case report shows a salvage procedure for thrombosis of the IMA during bilateral autologous breast reconstruction in a 51-year-old patient who had undergone repeated irradiation of the chest wall after Hodgkin's disease and recurrent breast carcinoma of the right side. After mastectomy of the right breast and prophylactic mastectomy of the left breast, the patient desired breast reconstruction with autologous tissue. During simultaneous bilateral breast reconstruction using two deep inferior epigastric perforator (DIEP) flaps anastomosed to the left and right inframammary vessels, arterial anastomosis to the right IMA was not feasible due to arterial thrombosis. A salvage procedure using an interpositional cephalic vein graft as a crossover bypass and a subcutaneous presternal tunnel was used. The inferior epigastric artery of the right DIEP flap was anastomosed to the venous bypass, which was anastomosed to the contralateral IMA. Both flaps healed without any complications during the postoperative course and follow up of 6 months. The presented case shows the feasibility of a cross-over venous bypass procedure during bilateral breast reconstruction as salvage maneuver for the arterial anastomosis after repeated radiation of the unilateral breast.",
+    "abstract_tr": "",
+    "score": 0.6334
+  },
+  {
     "date": "2026-12-23",
     "category": "aesthetic",
     "pmid": "40795463",
