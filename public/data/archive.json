@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-25",
+    "category": "aesthetic",
+    "pmid": "34402317",
+    "title": "Three-Dimensional Analysis of Definitive Secondary Unilateral Cleft Rhinoplasty Using Cartilage Graft.",
+    "authors": "Hantawornchaikit T, Arayasantiparb R, Kc K et al.",
+    "journal": "Cleft Palate Craniofac J",
+    "year": 2022,
+    "doi": "10.1177/10556656211034099",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34402317/",
+    "citation_count": 8,
+    "rcr": 1.7472896394200543,
+    "abstract": "OBJECTIVE: Three-dimensional assessment of nasal morphology in patients with unilateral cleft lip nose treated by cartilage graft augmentation. DESIGN: Retrospective study. PATIENTS AND INTERVENTION: Thirteen patients with unilateral cleft lip nose underwent definitive secondary rhinoplasty and postsurgical changes were examined using a three-dimensional (3D) laser scan. MAIN OUTCOME MEASURE: Nasal dorsum length, nasal tip, alar width, and alar base width in frontal view; nasion depth, nasal tip projection, nasal dorsal angle, and nasal tip angle in lateral view; nostril width, nostril height, and nasal tip height in basal view were measured at preoperative (T1: within 6 months), short follow-up (T2: 2-10 weeks), and long follow-up (T3: 9-14 months). RESULTS: A significant change in alar width, alar base width, nostril width, and nostril height at the cleft side, nasal dorsum length, nasion depth, nasal tip projection, and nasal tip height was observed from T1 to T3 follow-up after rhinoplasty ( CONCLUSIONS: 3D imaging evaluation after secondary cleft rhinoplasty demonstrated improved functional and aesthetic outcomes using a septal or conchal graft.",
+    "abstract_tr": "",
+    "score": 0.7095
+  },
+  {
+    "date": "2026-12-25",
+    "category": "reconstructive",
+    "pmid": "38717156",
+    "title": "Timing of Autologous Tissue Breast Reconstruction Does Not Affect Free Flap Failure.",
+    "authors": "Kalmar CL, Montorfano L, Thayer WP et al.",
+    "journal": "Ann Plast Surg",
+    "year": 2024,
+    "doi": "10.1097/SAP.0000000000003900",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38717156/",
+    "citation_count": 2,
+    "rcr": 0.8510377119694429,
+    "abstract": "This study aimed to determine whether there is a difference in free flap failure based on the decision to undergo immediate versus delayed autologous tissue breast reconstruction after mastectomy. The National Surgical Quality Improvement Program database was queried for breast free flap procedures performed between 2015 and 2020. This study demonstrates that the decision to undergo immediate versus delayed autologous tissue breast reconstruction does not have a significant association with free flap failure. This remains true regardless of whether patients undergo unilateral mastectomy with reconstruction or whether patients choose to also undergo contralateral prophylactic mastectomy with reconstruction.",
+    "abstract_tr": "",
+    "score": 0.6189
+  },
+  {
     "date": "2026-12-24",
     "category": "aesthetic",
     "pmid": "40227917",
