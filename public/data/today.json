@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "articles": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "category": "aesthetic",
-      "pmid": "40167099",
-      "title": "Using Facial Recognition Software to Quantify Perceived Age Reduction in Patients Undergoing Blepharoplasty.",
-      "authors": "Khong J, Davis AJ, Wei O et al.",
-      "journal": "Ann Plast Surg",
-      "year": 2025,
-      "doi": "10.1097/SAP.0000000000004319",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40167099/",
-      "citation_count": 3,
-      "rcr": 2.894491595014668,
-      "abstract": "INTRODUCTION: Changes to periorbital morphology, including decreased skin elasticity and ptosis, contribute to the appearance of an aging face. Consequently, many patients seek blepharoplasty surgery to address these changes. However, objective measures of surgical success remain sparse. Therefore, we investigated the ability of convolutional neural networks (CNNs) to assess differences in perceived age before and after blepharoplasty and examined correlations between CNN-generated results and human evaluations. METHODS: Pre- and postoperative patient blepharoplasty images from inception through December 2023 were extracted from the American Society of Plastic Surgeons website. Patient age, follow-up time, gender, and type of procedure were recorded. Two CNN-based platforms, FacePlusPlus (Beijing, China) and Amazon Rekognition (Seattle, WA), were used to estimate patients' pre- and postoperative ages. Two trained volunteers rated patients' aesthetic changes using the Global Aesthetic Improvement Scale (GAIS). Statistical analyses to compare patients' pre- and postoperative CNN-estimated ages and factors associated with perceived age reduction included paired t tests, linear regressions, and ANOVA tests. RESULTS: Ninety-four patients were included in the analysis (mean age, 52.4 ± 10.5 years; 84.0% female). Preoperatively, the CNNs estimated patients to be 2.4 years younger than their true ages (estimated age, 50.0 years; true age, 52.4 years; P < 0.05). Postoperatively, the CNNs perceived an average of 3.2 years of age reduction (estimated preoperative age, 50.0 years; estimated postoperative age, 46.8 years; P < 0.01). Perceived age reduction was not associated with gender, true preoperative age, or procedure type (P > 0.05). GAIS scores positively correlated with perceived age reduction (r = 0.33, P < 0.05). Patients estimated as older than their true preoperative age had greater CNN-perceived age reductions compared to those estimated as younger (5.0-year reduction vs. 2.3-year reduction, P < 0.05). The discrepancy between preoperative estimated age and true age correlated with postoperative age reduction (r = 0.31, P < 0.05). CONCLUSIONS: Convolutional neural networks quantified reductions in perceived age following blepharoplasty, with results aligning with human evaluations. CNN-perceived age reduction was greatest in patients who appeared older than their true age, particularly for those with larger discrepancies. These findings support the potential utility of CNNs as objective tools for assessing aesthetic outcomes and may help preoperatively guide patient expectations for postoperative age reduction.",
+      "pmid": "35554489",
+      "title": "Evolution of the Septal Extension Graft in Endonasal Rhinoplasty: Long-term Efficacy and Reliability.",
+      "authors": "Harel M, Shir-Az O, Berl A et al.",
+      "journal": "Aesthet Surg J",
+      "year": 2022,
+      "doi": "10.1093/asj/sjac121",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35554489/",
+      "citation_count": 8,
+      "rcr": 1.6794111841095782,
+      "abstract": "BACKGROUND: Proper nasal tip projection and rotation have a strong impact on nasal aesthetics. Septal extension graft (SEG) is one of the tools employed to improve tip projection and rotation when performing rhinoplasty. This graft typically overlaps the existing caudal septum in the midline position, lengthening it and facilitating the repositioning of the tip. OBJECTIVES: The authors sought to describe the technical evolution of the SEG in endonasal rhinoplasty and evaluate the reliability and long-term efficacy of the current technique. METHODS: The authors evaluated presurgical and postsurgical photographs of the nasolabial angle and nasal proportions in 60 patients who underwent endonasal rhinoplasty with SEG. RESULTS: The study demonstrated a clear improvement in tip projection and rotation at the 1-year follow-up. The mean preoperative nasolabial angle was 93.75° ± 9.45° compared with 101.1° ± 5.3° following surgery. Although both were normally distributed, the range of the postoperative nasolabial angle was narrower than 1-year preoperatively (standard deviation = 5.3° vs 9.45°, respectively). The Crumley ratio, utilized to describe nasal proportions, presented significant changes in nasal proportions: 3.84 preoperatively and 4.04 postoperatively (95% confidence interval = -0.24 to -0.149; P < 0.001). CONCLUSIONS: The utilization of SEG in endonasal rhinoplasty has significantly changed since first described in 2006. The adaptations made to this technique render it more reliable, and our study demonstrates its efficacy in improving tip projection and rotation over the long-term.",
       "abstract_tr": "",
-      "score": 0.985
+      "score": 0.6922
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "category": "reconstructive",
-      "pmid": "35727674",
-      "title": "Resurfacing of Face and Neck Using Superthin Thoracodorsal Artery Perforator Free Flaps.",
-      "authors": "Chang LS, Lim JH, Kim YH",
-      "journal": "J Craniofac Surg",
-      "year": 2022,
-      "doi": "10.1097/SCS.0000000000008249",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35727674/",
-      "citation_count": 7,
-      "rcr": 1.3851922569106594,
-      "abstract": "BACKGROUND: Resurfacing of facial and neck defects is challenging due to the unique skin color, texture, and thickness of the region. With the development of microsurgical reconstruction, perforator- free flaps can provide adequate soft tissue. However, despite various modifications, such flaps hardly satisfy cosmetic requirements, due to differences in color and bulkiness. We have used superthin thoracodorsal artery perforator (TDAp) free flaps to overcome these limitations. METHODS: Between January 2012 and January 2020, 15 patients underwent reconstructive procedures for facial and neck soft tissue defects using superthin TDAp free flaps. First a perforator was found above the deep fascia and a flap was elevated over the superficial fascia layer. A process named \"pushing with pressure and cutting\" was carried out before pedicle ligation until all the superficial fat tissue had been removed except for around the perforator. Patient satisfaction was evaluated using a questionnaire about color, contour, and overall satisfaction a minimum of 12 months after surgery. RESULTS: Flap size ranged from 6 × 4 cm to 25 × 14 cm (mean, 126.3 cm2). Final flap thickness ranged from 4 to 6 mm. (mean, 4.97 mm). All flaps survived without any loss and there were no flap-related complications. After a mean follow-up period of 14.4 months, patients were satisfied with the aesthetic results, and cervical range of motion increased by 11.25 degree on average in burn scar contracture patients. CONCLUSIONS: The superthin TDAp free flap is an excellent alternative to face and neck resurfacing, providing a large and thin flap with excellent color matching and good vascularity.",
+      "pmid": "34619036",
+      "title": "Clinical Application of Pre-Expanded Perforator Flaps.",
+      "authors": "Qiao Z, Wang X, Deng Y et al.",
+      "journal": "Facial Plast Surg Aesthet Med",
+      "year": 2023,
+      "doi": "10.1089/fpsam.2021.0169",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34619036/",
+      "citation_count": 4,
+      "rcr": 1.442149049796928,
+      "abstract": "",
       "abstract_tr": "",
-      "score": 0.6181
+      "score": 0.6161
     }
   ]
 }
