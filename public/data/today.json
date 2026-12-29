@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "articles": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "category": "aesthetic",
-      "pmid": "36092793",
-      "title": "Effect of Multichannel Convolutional Neural Network-Based Model on the Repair and Aesthetic Effect of Eye Plastic Surgery Patients.",
-      "authors": "YixinQu, BingyingLin, ShuilingLi et al.",
-      "journal": "Comput Math Methods Med",
-      "year": 2022,
-      "doi": "10.1155/2022/5315146",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36092793/",
-      "citation_count": 16,
-      "rcr": 2.3644773118094595,
-      "abstract": "OBJECTIVE: This study is aimed at exploring the impact of eye model based on multichannel convolutional neural network (CNN) on eye plastic surgery and aesthetic effect, thus formulating methods to improve the effect of eye plastic surgery. METHODS: A total of 64 patients who underwent pouch plastic surgery from January 2020 to March 2021 were selected as the research objects and were divided into observation group and control group by random number table method. The subjects in the observation group were evaluated by multichannel CNN-based eye model and doctors' experience, while those in the control group were evaluated by doctors' experience only, with 32 cases in both groups. Blepharoplasty, lower eyelid skin wrinkles, skin luster, and aesthetic scores were compared between the two groups. RESULTS: The similarity between the multichannel CNN model detected shape and the actual eye shape (98.78%) was considerably higher than that of the CNN model detected shape (78.65%) ( CONCLUSION: The eye model based on the multichannel CNN model was helpful to improve the surgical repair and aesthetic effect of patients and can improve the occurrence of postoperative complications.",
+      "pmid": "38286900",
+      "title": "Rejuvenation in Men Facial Aging: A Combined Approach.",
+      "authors": "Klinger M, Fondrini R, Bandi V et al.",
+      "journal": "Aesthetic Plast Surg",
+      "year": 2024,
+      "doi": "10.1007/s00266-023-03839-5",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38286900/",
+      "citation_count": 3,
+      "rcr": 1.7577981312702182,
+      "abstract": "Facelift surgery, also known as rhytidectomy, is a popular cosmetic procedure aimed at reversing the signs of facial aging. While facelift surgery is more commonly performed in women, an increasing number of men are seeking this procedure to maintain a youthful appearance. The long recovery period conflicts the overall primary outcome anticipated by men undergoing rhytidectomy, i.e., appear younger, youthful, and ready to reaffirm their value in the working environment. Anterior direct neck lift, blepharoplasty (upper and lower eyelid blepharoplasty), and lipofilling are three techniques that have been shown to be effective in improving facial rejuvenation outcomes in elderly male patients. However, there is little to no evidence of the safety and efficacy of these techniques when used in combination. By combining these techniques, we hypothesized that we could achieve outcomes comparable to traditional facelift surgery, but with a lower risk of complications and a shorter recovery time. We conducted a retrospective case series study of 18 male patients who underwent facial rejuvenation surgery using the combination of anterior direct neck lift, blepharoplasty (upper and lower eyelid blepharoplasty), and lipofilling at our institution between 2018 and 2021. All 18 patients completed the study, with an average follow-up of 12 months. No major complications were observed, and all patients reported a high level of satisfaction with their outcomes.Level of Evidence IV This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
       "abstract_tr": "",
-      "score": 0.74
+      "score": 0.6867
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "category": "reconstructive",
-      "pmid": "38658260",
-      "title": "Free-flap reconstruction methods in head-and-neck oncologic surgery: A CROSS practice survey of members of the French GETTEC Head-and-Neck Tumor Study Group.",
-      "authors": "Cosset T, Tonnerre D, Gorphe P et al.",
-      "journal": "Eur Ann Otorhinolaryngol Head Neck Dis",
-      "year": 2024,
-      "doi": "10.1016/j.anorl.2024.04.002",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38658260/",
-      "citation_count": 3,
-      "rcr": 1.321790761895099,
-      "abstract": "OBJECTIVE: To survey practices concerning the use of anticoagulants and antiplatelets in microvascular free-flap reconstruction following oncological surgery of the head and neck. METHODS: A survey of practices was carried out between September 2022 and March 2023. An online questionnaire was sent to members of the French GETTEC Head-and-Neck Tumor Study Group in all French centers practicing head-and-neck cancer surgery with reconstruction using microvascular free-flaps. The questionnaire asked surgeons about their practices regarding the use of intra- and postoperative anticoagulants and antiplatelets, preoperative management of comorbidities, and prevention of postoperative complications. RESULTS: Sixty-one percent of the 38 respondents (23/38) used intraoperative intravenous heparin injection, associated to flap irrigation with heparin for 76% of surgeons (29/38) and/or a heparin solution bath for 37% (14/38). Postoperative anticoagulation was used by 95% of surgeons (36/38), and antiplatelets by 40% (15/38). Postoperatively, 40% (15/38) carried out monitoring using an implantable micro-Doppler probe, associated to analysis of clinical characteristics of the flap. CONCLUSION: Reconstructive surgery using microvascular free-flaps involves numerous factors that can influence success. Prospective studies, particularly concerning the management of anticoagulants, could enable a national consensus on methods for free-flap reconstruction.",
+      "pmid": "34608998",
+      "title": "Anatomic study of the profunda artery perforators by multidetector CT scanner and clinical use of the banana-shaped flap design for breast reconstruction.",
+      "authors": "Zeltzer AA, Waked K, Brussaard C et al.",
+      "journal": "J Surg Oncol",
+      "year": 2022,
+      "doi": "10.1002/jso.26703",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34608998/",
+      "citation_count": 7,
+      "rcr": 1.3326378851426812,
+      "abstract": "BACKGROUND: The profunda artery perforator (PAP) flap is a well-known free flap for breast reconstruction. However, a reproducible perforator mapping system has yet to be developed. METHODS: The PAP perforators were localized by CTA using a novel X-Y axis system. Flap dimensions were based on the CTA images and localized PAP-perforators. Perioperative findings and postoperative outcomes were analyzed. RESULTS: A total of 70 lower limbs and 180 PAP perforators were evaluated. An average of 2.78 ± 1.22 and 2.22 ± 0.96 perforators were seen, in the right and left legs, respectively, and were divided in five clusters (PAP1-PAP5) based on their location on the Y-axis. The course of the perforators was noted as well as the average diameter at the origin. The overall average diameter was 1.99 ± 0.86 mm. A banana-shaped PAP-flap was harvested in 10 patients. The mean operative time was 278 min, pedicle length 76 ± 12 mm, and mean flap weight 247 g. No major complications were seen. CONCLUSION: The PAP flap can be mapped by CTA in a reproducible way. The X and Y axes are based on fixed anatomic landmarks and may form the basis for a banana-shaped flap design of the PAP-flap.",
       "abstract_tr": "",
-      "score": 0.645
+      "score": 0.6358
     }
   ]
 }
