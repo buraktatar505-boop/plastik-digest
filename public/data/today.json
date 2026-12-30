@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "articles": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "aesthetic",
-      "pmid": "38286900",
-      "title": "Rejuvenation in Men Facial Aging: A Combined Approach.",
-      "authors": "Klinger M, Fondrini R, Bandi V et al.",
-      "journal": "Aesthetic Plast Surg",
-      "year": 2024,
-      "doi": "10.1007/s00266-023-03839-5",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38286900/",
+      "pmid": "37925916",
+      "title": "Visual representation of diversity in online patient education materials for reduction mammaplasty.",
+      "authors": "Kammien AJ, Zhao KL, Wride AM et al.",
+      "journal": "J Plast Reconstr Aesthet Surg",
+      "year": 2023,
+      "doi": "10.1016/j.bjps.2023.10.110",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37925916/",
       "citation_count": 3,
-      "rcr": 1.7577981312702182,
-      "abstract": "Facelift surgery, also known as rhytidectomy, is a popular cosmetic procedure aimed at reversing the signs of facial aging. While facelift surgery is more commonly performed in women, an increasing number of men are seeking this procedure to maintain a youthful appearance. The long recovery period conflicts the overall primary outcome anticipated by men undergoing rhytidectomy, i.e., appear younger, youthful, and ready to reaffirm their value in the working environment. Anterior direct neck lift, blepharoplasty (upper and lower eyelid blepharoplasty), and lipofilling are three techniques that have been shown to be effective in improving facial rejuvenation outcomes in elderly male patients. However, there is little to no evidence of the safety and efficacy of these techniques when used in combination. By combining these techniques, we hypothesized that we could achieve outcomes comparable to traditional facelift surgery, but with a lower risk of complications and a shorter recovery time. We conducted a retrospective case series study of 18 male patients who underwent facial rejuvenation surgery using the combination of anterior direct neck lift, blepharoplasty (upper and lower eyelid blepharoplasty), and lipofilling at our institution between 2018 and 2021. All 18 patients completed the study, with an average follow-up of 12 months. No major complications were observed, and all patients reported a high level of satisfaction with their outcomes.Level of Evidence IV This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "rcr": 0.9829142609096034,
+      "abstract": "Online patient education materials play an important role in plastic surgery, and surgeons should ensure that materials accurately reflect their patient population. This study compared the skin tone of images in online materials from the American Society of Plastic Surgeons (ASPS), academic plastic surgery programs, and private groups to the demographics of the United States (US) reduction mammaplasty population. Images within patient education materials and embedded photo galleries were assessed and skin tones were categorized using the Fitzpatrick Skin Scale (FSS). Two reviewers evaluated 616 images. Scores of 1-3 were categorized as White, while scores of 4-6 were classified as non-White. The proportion of images categorized as White and non-White were compared to the demographics of the reduction mammaplasty population in the US. Of 616 images, 82% were classified as White, while 18% were non-White. This distribution differed significantly from the racial demographic distribution of patients undergoing reduction mammaplasty in the US in 2020, where 48% identified as White and 52% as non-White (p < 0.001). There was also a statistically significant difference in the distribution of FSS scores between the materials from the ASPS, academic programs, and private surgeon groups, with private groups having a lower percentage of non-White images (p = 0.028). These findings suggest that implicit bias may impact the creation of patient education materials for reduction mammaplasty and highlights the need for improvement in distributing patient education materials that accurately represent the diverse reduction mammaplasty population.",
       "abstract_tr": "",
-      "score": 0.6867
+      "score": 0.6348
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "reconstructive",
-      "pmid": "34608998",
-      "title": "Anatomic study of the profunda artery perforators by multidetector CT scanner and clinical use of the banana-shaped flap design for breast reconstruction.",
-      "authors": "Zeltzer AA, Waked K, Brussaard C et al.",
-      "journal": "J Surg Oncol",
+      "pmid": "34924327",
+      "title": "Assessment of deep inferior epigastric perforator flap perfusion with near-infrared fluorescence: A pilot study and description of a standardized working protocol.",
+      "authors": "Michi M, Verduijn PS, Corion LUM et al.",
+      "journal": "J Plast Reconstr Aesthet Surg",
       "year": 2022,
-      "doi": "10.1002/jso.26703",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34608998/",
-      "citation_count": 7,
-      "rcr": 1.3326378851426812,
-      "abstract": "BACKGROUND: The profunda artery perforator (PAP) flap is a well-known free flap for breast reconstruction. However, a reproducible perforator mapping system has yet to be developed. METHODS: The PAP perforators were localized by CTA using a novel X-Y axis system. Flap dimensions were based on the CTA images and localized PAP-perforators. Perioperative findings and postoperative outcomes were analyzed. RESULTS: A total of 70 lower limbs and 180 PAP perforators were evaluated. An average of 2.78 ± 1.22 and 2.22 ± 0.96 perforators were seen, in the right and left legs, respectively, and were divided in five clusters (PAP1-PAP5) based on their location on the Y-axis. The course of the perforators was noted as well as the average diameter at the origin. The overall average diameter was 1.99 ± 0.86 mm. A banana-shaped PAP-flap was harvested in 10 patients. The mean operative time was 278 min, pedicle length 76 ± 12 mm, and mean flap weight 247 g. No major complications were seen. CONCLUSION: The PAP flap can be mapped by CTA in a reproducible way. The X and Y axes are based on fixed anatomic landmarks and may form the basis for a banana-shaped flap design of the PAP-flap.",
+      "doi": "10.1016/j.bjps.2021.11.043",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34924327/",
+      "citation_count": 6,
+      "rcr": 0.7996631230785733,
+      "abstract": "Fat necrosis (FN) is a common complication after autologous breast reconstruction (ABR) using a free flap, which can influence reconstruction outcome and patient satisfaction. Intraoperative near-infrared fluorescence imaging using indocyanine green (ICG) permits the visualization of flap perfusion. The aim of this study was to assess the effect of near-infrared fluorescence on FN incidence in patients undergoing an ABR with a deep inferior epigastric perforator flap (DIEP) and to propose a standard working protocol for this technique. In this prospective study, patients undergoing one-sided ABR with a DIEP were included. The standard DIEP procedure was complemented with near-infrared fluorescence imaging using the fluorescent tracer ICG to evaluate flap perfusion. This cohort was compared to a retrospective cohort of DIEP procedures without near-infrared fluorescence imaging. Patients and surgery characteristics, as well as postoperative complications, were registered and compared. In both cohorts, 24 patients were included. No significant differences were present between patients and surgery characteristics, including no difference in duration of surgery. In the prospective and retrospective group, the incidence of FN was 4.2% and 33%, respectively (p-value = 0.023). Moreover, microsurgeons were positive about using near-infrared fluorescence as it either provided additional information about perfusion or confirmed the clinical assessment. Our pilot study showed a significant decrease of FN in patients undergoing an ABR with a DIEP when near-infrared fluorescence imaging was used to assess flap perfusion. This study provides a standardized working protocol for near-infrared fluorescence imaging. In the future, large multicenter studies should focus on the quantification of near-infrared fluorescence imaging.",
       "abstract_tr": "",
-      "score": 0.6358
+      "score": 0.6439
     }
   ]
 }
