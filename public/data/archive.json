@@ -1,5 +1,37 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "aesthetic",
+    "pmid": "39815024",
+    "title": "Efficacy of Renuvion Helium Plasma to Improve the Appearance of Loose Skin in Patients Undergoing Abdominoplasty After Massive Weight Loss: A Prospective Controlled Randomized Study.",
+    "authors": "Barone M, Salzillo R, De Bernardis R et al.",
+    "journal": "Aesthetic Plast Surg",
+    "year": 2025,
+    "doi": "10.1007/s00266-024-04655-1",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39815024/",
+    "citation_count": 5,
+    "rcr": 5.252156763960075,
+    "abstract": "INTRODUCTION: Renuvion was the first FDA approved helium plasma device utilized for subdermal tissue heating to reduce skin laxity. The purpose of this study was to demonstrate that the use of Renuvion improves the outcomes, skin quality and reduces the edema faster after lipoabdominoplasty. MATERIALS AND METHODS: Patients with abdominal skin laxity after a weight loss of at least 20 kg, nonsmokers, without major comorbidities, with a minimum 2-year follow-up and standardized pre- and postoperative photographs were included in this study. They were randomly divided in two groups: group 1, lipoabdominoplasty alone; group 2, lipoabdominoplasty and Renuvion. Both the patients and two of the authors measuring outcomes were blinded to the treatment methods. Postoperatively, all patients were administered the BODY-Q satisfaction with abdomen and appraisal of excess skin scales. Two independent plastic surgeons reviewed photographs, rating the outcomes on a 1-5 visual analog scale (VAS). Pinch test and ultrasound of the subcutaneous tissue were also performed. RESULTS: Seventy-six patients were enrolled, 33 males and 43 females, aged between 20 and 50 years. The BODY-Q satisfaction with abdomen scores were higher in group 2 in the 6-month (p = 0.007), 1-year (p = 0.021) and 2-year (p = 0.024) evaluations. The BODY-Q appraisal of excess skin scores were significantly higher in group 2 in the 6-month (p < 0.0001), 1-year (p < 0.0001) and 2-year (p < 0.0001) postoperative evaluations. The VAS scale reported higher scores in group 2 (p = 0.01). Ultrasound at 6 months postoperatively demonstrated lower subcutaneous thickness in group 2 (31 mm ± 2.8 SD) compared to group 1 (42 mm ± 1.4 SD) implying a faster edema reabsorption. CONCLUSIONS: Data showed a significantly greater improvement of abdominal skin laxity in patients treated with Renuvion compared to those who underwent lipoabdominoplasty alone. This is the first prospective randomized study about Renuvion and lipoabdominoplasty and could be considered a pilot study. LEVEL OF EVIDENCE V: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+    "abstract_tr": "",
+    "score": 0.77
+  },
+  {
+    "date": "2027-01-01",
+    "category": "reconstructive",
+    "pmid": "40054295",
+    "title": "Complications associated with abdominal incisional wound vacuum assisted closure following deep inferior epigastric perforator flap harvest for breast reconstruction: A single institution retrospective study.",
+    "authors": "Haas E, Garoosi K, Kalia N et al.",
+    "journal": "J Plast Reconstr Aesthet Surg",
+    "year": 2025,
+    "doi": "10.1016/j.bjps.2024.11.054",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40054295/",
+    "citation_count": 7,
+    "rcr": 4.655228041817735,
+    "abstract": "BACKGROUND: The deep inferior epigastric perforator (DIEP) free flap reconstruction is a preferred breast reconstruction technique due to its muscle-sparing approach and patient satisfaction. However, donor-site complications, particularly wound dehiscence, remain a concern. Closed incision negative pressure wound therapy using wound vacuum assisted closure (VAC) systems may reduce these complications by enhancing perfusion and minimizing edema. This study evaluated the association between postoperative wound VAC use and complications in DIEP flap reconstruction. METHODS: A retrospective cohort study was conducted at the University of Colorado, comparing the postoperative outcomes in patients who received closed incision negative pressure therapy (VAC) during DIEP flap reconstruction to those who did not (No VAC). Demographic and clinical characteristics, as well as 90-day abdominal complications, were compared between the cohorts. Statistical analyses included t-test, Wilcoxon rank-sum test, Chi-squared test, and multivariable logistic regression, with a p-value of ≤0.05 considered significant. RESULTS: From 2021 to 2023, 302 patients were identified, with 114 (38%) receiving a wound VAC. The VAC group was older (mean age 53±10 vs. 50±10 years, p=0.03) and had longer operative times (534±108 vs. 495±110 min, p=0.003). No significant differences were observed in body mass index, ASA class, or most comorbidities. Complications such as hematoma, seroma, infection, wound dehiscence, bulge, hernia, ED visits, and readmissions showed no significant differences between the groups. Multivariable regression indicated a non-significant trend toward fewer complications with VAC use (adjusted OR 0.549, 95% CI 0.277-1.088, p=0.08). CONCLUSION: The use of incisional VAC did not significantly reduce abdominal complications following DIEP flap reconstruction. However, a nonsignificant trend toward fewer complications suggests that further investigation with larger, multi-institutional studies is warranted.",
+    "abstract_tr": "",
+    "score": 0.97
+  },
+  {
     "date": "2026-12-31",
     "category": "aesthetic",
     "pmid": "36849664",
